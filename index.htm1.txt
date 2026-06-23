@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Complete Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: #2563eb;
+            color: white;
+            padding: 50px;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ahmed's First Website</h1>
+        <p>Learning HTML, CSS and JavaScript</p>
+    </header>
+
+    <section>
+        <div class="card">
+            <h2>About Me</h2>
+
+            <p>
+                I am learning web development and this is my first website.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>My Goals</h2>
+
+            <ul style="text-align:left;">
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn JavaScript</li>
+                <li>Publish websites online</li>
+            </ul>
+        </div>
+
+        <button onclick="showMessage()">
+            Click Me
+        </button>
+    </section>
+
+    <script>
+        function showMessage() {
+            alert("Congratulations! Your JavaScript is working.");
+        }
+    </script>
+
+</body>
+
+</html>
